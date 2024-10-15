@@ -1,1 +1,0 @@
-Informacion de requisitos de informacion

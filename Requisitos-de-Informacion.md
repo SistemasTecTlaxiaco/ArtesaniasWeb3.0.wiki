@@ -1,1 +1,1 @@
-Informcion
+Informacion
